@@ -1,14 +1,14 @@
 {
-  "asOf": "2026-11-02",
+  "asOf": "2026-12-01",
   "units": {
-    "ad-library-radar": 76,
+    "ad-library-radar": 103,
     "bebetter-studio": 148,
-    "conversational-commerce": 115
+    "conversational-commerce": 5
   },
   "pace": {
     "publishing-studio": {
-      "posts": 8,
-      "days": 7
+      "posts": 13,
+      "days": 30
     }
   }
 }
